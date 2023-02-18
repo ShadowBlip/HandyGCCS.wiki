@@ -12,7 +12,7 @@ AMD devices can be used in conjunction with RyzenAdj to toggle performance betwe
 
 # Supported Devices
 ## Abernic Win 600
-The Abernic Win 600 has three buttons, each with two states (long and short press).
+The Abernic Win 600 has three buttons, each with two states (long and short press). It does not have a typical mode/guide/steam/Xbox button, so it must be emulated by one of the face buttons.
 
 ### Default Mapping
 - Button 1 (KB Long): Screenshot in Steam GamepadUI (New Big Picture)
@@ -23,7 +23,7 @@ The Abernic Win 600 has three buttons, each with two states (long and short pres
 - Button 5 (Windows Logo Long): Toggle performance mode 
 
 ## AOKZOE A1
-The AOKZOE A1 has three face buttons, one on the left and two on the right. It also has a BMI-260 gyro that doesn't currently have support in Linux.
+The AOKZOE A1 has three face buttons, one on the left and two on the right. It does not have a typical mode/guide/steam/Xbox button, so it must be emulated by one of the face buttons. It also has a BMI-260 gyro that doesn't currently have support in Linux.
 
 ### Default Mapping 
 
@@ -34,9 +34,7 @@ The AOKZOE A1 has three face buttons, one on the left and two on the right. It a
 - Button 5 (Left Long): Open Quick Access Menu in Steam GamepadUI. (New big picture)
 
 ## AYANEO 2
-The AYANEO 2 has two face buttons and two top "C" buttons.
-
-The AYANEO 2 does not have a typical mode/guide/steam/Xbox button, so it must be emulated by one of the face buttons.
+The AYANEO 2 has two face buttons and two top "C" buttons. It does not have a typical mode/guide/steam/Xbox button, so it must be emulated by one of the face buttons.
 
 The AYANEO 2 has a BMI-260 gyro that doesn't currently have support in Linux.
 
@@ -63,9 +61,7 @@ There are also additional key combos that can be activated by holding the VOL DO
 
 ## AYANEO AIR (series)
 
-The AYANEO AIR and AIR PRO models have two face buttons and two top "C" buttons.
-
-The AYANEO AIR series does not have a typical mode/guide/steam/Xbox button, so it must be emulated by one of the face buttons.
+The AYANEO AIR and AIR PRO models have two face buttons and two top "C" buttons. It does not have a typical mode/guide/steam/Xbox button, so it must be emulated by one of the face buttons.
 
 The non pro AIR has a BMI-160 gyro. The Pro models have a BMI-260 gyro that doesn't currently have support in Linux.
 
@@ -90,9 +86,7 @@ The non pro AIR has a BMI-160 gyro. The Pro models have a BMI-260 gyro that does
 - Button 6 (Large face + small face): Toggle performance mode.
 
 ## AYANEO NEXT (series)
-The AYANEO NEXT models have two face buttons.
-
-The AYANEO NEXT series does not have a typical mode/guide/steam/Xbox button, so it must be emulated by one of the face buttons.
+The AYANEO NEXT models have two face buttons. It does not have a typical mode/guide/steam/Xbox button, so it must be emulated by one of the face buttons.
 
 The AYANEO NEXT series has a BMI-160 gyro.
 
@@ -105,7 +99,7 @@ The AYANEO NEXT series has a BMI-160 gyro.
 - Button 6 (Large face + small face): Toggle performance mode.
 
 ## GPD WinMax 2
-The GPD WinMax2 has two buttons.on the rear of the device. It also features a BMI-160 gyro device.
+The GPD WinMax2 has two buttons on the rear of the device. It also features a BMI-160 gyro device.
 
 ### Default Mapping
 - Button 1: Not present
@@ -127,7 +121,8 @@ The ONEXPLAYER 1 T08 has three face buttons, one on the left and two on the righ
 - Button 5 (Left Long): Open Quick Access Menu in Steam GamepadUI. (New big picture)
 
 ## ONEXPLAYER 1S A08
-The ONEXPLAYER 1S A08 has three face buttons, one on the left and two on the right.
+The ONEXPLAYER 1S A08 has three face buttons, one on the left and two on the right. 
+It does not have a typical mode/guide/steam/Xbox button, so it must be emulated by one of the face buttons.
 
 ### Default Mapping 
 
@@ -138,7 +133,7 @@ The ONEXPLAYER 1S A08 has three face buttons, one on the left and two on the rig
 - Button 5 (Left Long): Open Quick Access Menu in Steam GamepadUI. (New big picture)
 
 ## ONEXPLAYER 1S T08
-The ONEXPLAYER 1S T08 has three face buttons, one on the left and two on the right.
+The ONEXPLAYER 1S T08 has three face buttons, one on the left and two on the right. It does not have a typical mode/guide/steam/Xbox button, so it must be emulated by one of the face buttons.
 
 ### Default Mapping 
 
@@ -149,7 +144,7 @@ The ONEXPLAYER 1S T08 has three face buttons, one on the left and two on the rig
 - Button 5 (Left Long): Open Quick Access Menu in Steam GamepadUI. (New big picture)
 
 ## ONEXPLAYER Mini A07
-The ONEXPLAYER GUNDAM GA72 has three face buttons, one on the left and two on the right. It also features a BMI-160 gyro
+The ONEXPLAYER GUNDAM GA72 has three face buttons, one on the left and two on the right. It does not have a typical mode/guide/steam/Xbox button, so it must be emulated by one of the face buttons. It also features a BMI-160 gyro.
 
 ### Default Mapping 
 
@@ -160,7 +155,7 @@ The ONEXPLAYER GUNDAM GA72 has three face buttons, one on the left and two on th
 - Button 5 (Left Long): Open Quick Access Menu in Steam GamepadUI. (New big picture)
 
 ## ONEXPLAYER Mini GA72
-The ONEXPLAYER Mini GA72 has three face buttons, one on the left and two on the right.
+The ONEXPLAYER Mini GA72 has three face buttons, one on the left and two on the right. It does not have a typical mode/guide/steam/Xbox button, so it must be emulated by one of the face buttons.
 
 ### Default Mapping 
 
@@ -182,7 +177,7 @@ The ONEXPLAYER Mini GT72 has three face buttons, one on the left and two on the 
 - Button 5 (Left Long): Open Quick Access Menu in Steam GamepadUI. (New big picture)
 
 ## ONEXPLAYER Mini Pro
-The Mini Pro has three face buttons, one on the left and two on the right. It also has a BMI-260 gyro that doesn't currently have support in Linux.
+The Mini Pro has three face buttons, one on the left and two on the right. It does not have a typical mode/guide/steam/Xbox button, so it must be emulated by one of the face buttons. It also has a BMI-260 gyro that doesn't currently have support in Linux.
 
 ### Default Mapping 
 
@@ -193,7 +188,7 @@ The Mini Pro has three face buttons, one on the left and two on the right. It al
 - Button 5 (Left Long): Open Quick Access Menu in Steam GamepadUI. (New big picture)
 
 ## ONEXPLAYER GUNDAM GA72
-The ONEXPLAYER GUNDAM GA72 has three face buttons, one on the left and two on the right.
+The ONEXPLAYER GUNDAM GA72 has three face buttons, one on the left and two on the right.It does not have a typical mode/guide/steam/Xbox button, so it must be emulated by one of the face buttons.
 
 ### Default Mapping 
 
