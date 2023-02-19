@@ -20,7 +20,7 @@ The Abernic Win 600 has three buttons, each with two states (long and short pres
 - Button 3 (Home Long): ESC key.
 - Button 4 (KB Short): Open the GamepadUI (New Big Picture) On-screen Keyboard. Note: Due to a recent Steam client update, this feature will now only function while in game.
 - Button 5 (Windows Logo Short): Guide/Mode/Steam/Xbox button
-- Button 5 (Windows Logo Long): Toggle performance mode 
+- Button 6 (Windows Logo Long): Toggle performance mode 
 
 ## AOKZOE A1
 The AOKZOE A1 has three face buttons, one on the left and two on the right. It does not have a typical mode/guide/steam/Xbox button, so it must be emulated by one of the face buttons. It also has a BMI-260 gyro that doesn't currently have support in Linux.
@@ -114,7 +114,7 @@ The ONEXPLAYER 1 T08 has three face buttons, one on the left and two on the righ
 
 ### Default Mapping 
 
-- Button 1 (Left + Turbo): Toggle performance mode 
+- Button 1: Not present 
 - Button 2 (Left Short): Guide/Mode/Steam/Xbox button
 - Button 3: Not present 
 - Button 4 (KB Short): Open the GamepadUI (New Big Picture) On-screen Keyboard. Note: Due to a recent Steam client update, this feature will now only function while in game.
@@ -126,7 +126,7 @@ It does not have a typical mode/guide/steam/Xbox button, so it must be emulated 
 
 ### Default Mapping 
 
-- Button 1 (Left + Turbo): Toggle performance mode 
+- Button 1: Not present
 - Button 2 (Left Short): Guide/Mode/Steam/Xbox button
 - Button 3: Not present 
 - Button 4 (KB Short): Open the GamepadUI (New Big Picture) On-screen Keyboard. Note: Due to a recent Steam client update, this feature will now only function while in game.
@@ -137,7 +137,7 @@ The ONEXPLAYER 1S T08 has three face buttons, one on the left and two on the rig
 
 ### Default Mapping 
 
-- Button 1 (Left + Turbo): Toggle performance mode 
+- Button 1: Not present 
 - Button 2 (Left Short): Guide/Mode/Steam/Xbox button
 - Button 3: Not present 
 - Button 4 (KB Short): Open the GamepadUI (New Big Picture) On-screen Keyboard. Note: Due to a recent Steam client update, this feature will now only function while in game.
@@ -159,7 +159,7 @@ The ONEXPLAYER Mini GA72 has three face buttons, one on the left and two on the 
 
 ### Default Mapping 
 
-- Button 1 (Left + Turbo): Toggle performance mode 
+- Button 1: Not present 
 - Button 2 (Left Short): Guide/Mode/Steam/Xbox button
 - Button 3: Not present 
 - Button 4 (KB Short): Open the GamepadUI (New Big Picture) On-screen Keyboard. Note: Due to a recent Steam client update, this feature will now only function while in game.
@@ -170,7 +170,7 @@ The ONEXPLAYER Mini GT72 has three face buttons, one on the left and two on the 
 
 ### Default Mapping 
 
-- Button 1 (Left + Turbo): Toggle performance mode 
+- Button 1: Not present 
 - Button 2 (Left Short): Guide/Mode/Steam/Xbox button
 - Button 3: Not present 
 - Button 4 (KB Short): Open the GamepadUI (New Big Picture) On-screen Keyboard. Note: Due to a recent Steam client update, this feature will now only function while in game.
@@ -192,7 +192,7 @@ The ONEXPLAYER GUNDAM GA72 has three face buttons, one on the left and two on th
 
 ### Default Mapping 
 
-- Button 1 (Left + Turbo): Toggle performance mode 
+- Button 1: Not present 
 - Button 2 (Left Short): Guide/Mode/Steam/Xbox button
 - Button 3: Not present 
 - Button 4 (KB Short): Open the GamepadUI (New Big Picture) On-screen Keyboard. Note: Due to a recent Steam client update, this feature will now only function while in game.
