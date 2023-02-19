@@ -10,6 +10,34 @@ AMD devices can be used in conjunction with RyzenAdj to toggle performance betwe
  - Activate power-saving: Three short rumbles
  - Activate max-performance: One long and two short rumbles
 
+# Reconfiguring
+On first launch a configuration file is generated at `/etc/handyggcs/handyggcs.conf` which can be edited to change some of the default values. The default configuration looks like this:
+
+```
+[Button Map]
+"button1": "SCR"
+"button2": "QAM"
+"button3": "ESC"
+"button4": "OSK"
+"button5": "MODE"
+
+[Gyro]
+"sensitivity": "20"
+```
+
+Valid button mapping codes are as follows:
+```
+ALT_TAB
+ESC
+MODE
+KILL
+OSK
+QAM
+SCR
+```
+
+Adjusting the gyro sensitivity up/down will increase/decrease the motion multiplier added to the right joystick.
+
 # Supported Devices
 ## Abernic Win 600
 The Abernic Win 600 has three buttons, each with two states (long and short press). It does not have a typical mode/guide/steam/Xbox button, so it must be emulated by one of the face buttons.
@@ -197,32 +225,4 @@ The ONEXPLAYER GUNDAM GA72 has three face buttons, one on the left and two on th
 - Button 3: Not present 
 - Button 4 (KB Short): Open the GamepadUI (New Big Picture) On-screen Keyboard. Note: Due to a recent Steam client update, this feature will now only function while in game.
 - Button 5 (Left Long): Open Quick Access Menu in Steam GamepadUI. (New big picture)
-
-# Reconfiguring
-On first launch a configuration file is generated at `/etc/handyggcs/handyggcs.conf` which can be edited to change some of the default values. The default configuration looks like this:
-
-```
-[Button Map]
-"button1": "SCR"
-"button2": "QAM"
-"button3": "ESC"
-"button4": "OSK"
-"button5": "MODE"
-
-[Gyro]
-"sensitivity": "20"
-```
-
-Valid button mapping codes are as follows:
-```
-ALT_TAB
-ESC
-MODE
-KILL
-OSK
-QAM
-SCR
-```
-
-Adjusting the gyro sensitivity up/down will increase/decrease the motion multiplier added to the right joystick.
 
