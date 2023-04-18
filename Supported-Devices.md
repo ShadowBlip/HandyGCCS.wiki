@@ -128,21 +128,21 @@ It does not have a typical mode/guide/steam/Xbox button, so it must be emulated 
 ### Default Mapping 
 
 - Button 1: Not present
-- Button 2 (Left Short): Guide/Mode/Steam/Xbox button
+- Button 2 (Left Short): Open Quick Access Menu in Steam GamepadUI. (New big picture)
 - Button 3: Not present 
 - Button 4 (KB Short): Open the GamepadUI (New Big Picture) On-screen Keyboard. Note: Due to a recent Steam client update, this feature will now only function while in game.
-- Button 5 (Left Long): Open Quick Access Menu in Steam GamepadUI. (New big picture)
+- Button 5 (Left Long): Guide/Mode/Steam/Xbox button
 
 ## ONEXPLAYER 1S T08
 The ONEXPLAYER 1S T08 has three face buttons, one on the left and two on the right. It does not have a typical mode/guide/steam/Xbox button, so it must be emulated by one of the face buttons.
 
 ### Default Mapping 
 
-- Button 1: Not present 
-- Button 2 (Left Short): Guide/Mode/Steam/Xbox button
+- Button 1: Not present
+- Button 2 (Left Short): Open Quick Access Menu in Steam GamepadUI. (New big picture)
 - Button 3: Not present 
 - Button 4 (KB Short): Open the GamepadUI (New Big Picture) On-screen Keyboard. Note: Due to a recent Steam client update, this feature will now only function while in game.
-- Button 5 (Left Long): Open Quick Access Menu in Steam GamepadUI. (New big picture)
+- Button 5 (Left Long): Guide/Mode/Steam/Xbox button
 
 ## ONEXPLAYER Mini A07
 The ONEXPLAYER GUNDAM GA72 has three face buttons, one on the left and two on the right. It does not have a typical mode/guide/steam/Xbox button, so it must be emulated by one of the face buttons. It also features a BMI-160 gyro.
@@ -193,9 +193,9 @@ The ONEXPLAYER GUNDAM GA72 has three face buttons, one on the left and two on th
 
 ### Default Mapping 
 
-- Button 1: Not present 
-- Button 2 (Left Short): Guide/Mode/Steam/Xbox button
+- Button 1: Not present
+- Button 2 (Left Short): Open Quick Access Menu in Steam GamepadUI. (New big picture)
 - Button 3: Not present 
 - Button 4 (KB Short): Open the GamepadUI (New Big Picture) On-screen Keyboard. Note: Due to a recent Steam client update, this feature will now only function while in game.
-- Button 5 (Left Long): Open Quick Access Menu in Steam GamepadUI. (New big picture)
+- Button 5 (Left Long): Guide/Mode/Steam/Xbox button
 
