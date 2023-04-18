@@ -1,8 +1,9 @@
 # Supported Devices
-## Abernic Win 600
+## Anbernic
+### Abernic Win 600
 The Abernic Win 600 has three buttons, each with two states (long and short press). It does not have a typical mode/guide/steam/Xbox button, so it must be emulated by one of the face buttons.
 
-### Default Mapping
+#### Default Mapping
 - Button 1 (KB Long): Screenshot in Steam GamepadUI (New Big Picture)
 - Button 2 (Home Short): Open Quick Access Menu in Steam GamepadUI. (New big picture)
 - Button 3 (Home Long): ESC key.
