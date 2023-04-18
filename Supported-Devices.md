@@ -135,10 +135,11 @@ The GPD Win43 has two buttons on the rear of the device. It also features a BMI-
 - Button 5: Not present
 - Button 6 (left + right): Toggle performance mode.
 
-## ONEXPLAYER 1 T08
+## OneXPlayer
+### ONEXPLAYER 1 T08
 The ONEXPLAYER 1 T08 has three face buttons, one on the left and two on the right.
 
-### Default Mapping 
+#### Default Mapping 
 
 - Button 1: Not present 
 - Button 2 (Left Short): Guide/Mode/Steam/Xbox button
@@ -146,11 +147,11 @@ The ONEXPLAYER 1 T08 has three face buttons, one on the left and two on the righ
 - Button 4 (KB Short): Open the GamepadUI (New Big Picture) On-screen Keyboard. Note: Due to a recent Steam client update, this feature will now only function while in game.
 - Button 5 (Left Long): Open Quick Access Menu in Steam GamepadUI. (New big picture)
 
-## ONEXPLAYER 1S A08
+### ONEXPLAYER 1S A08
 The ONEXPLAYER 1S A08 has three face buttons, one on the left and two on the right. 
 It does not have a typical mode/guide/steam/Xbox button, so it must be emulated by one of the face buttons.
 
-### Default Mapping 
+#### Default Mapping 
 
 - Button 1: Not present
 - Button 2 (Left Short): Open Quick Access Menu in Steam GamepadUI. (New big picture)
@@ -158,10 +159,10 @@ It does not have a typical mode/guide/steam/Xbox button, so it must be emulated 
 - Button 4 (KB Short): Open the GamepadUI (New Big Picture) On-screen Keyboard. Note: Due to a recent Steam client update, this feature will now only function while in game.
 - Button 5 (Left Long): Guide/Mode/Steam/Xbox button
 
-## ONEXPLAYER 1S T08
+### ONEXPLAYER 1S T08
 The ONEXPLAYER 1S T08 has three face buttons, one on the left and two on the right. It does not have a typical mode/guide/steam/Xbox button, so it must be emulated by one of the face buttons.
 
-### Default Mapping 
+#### Default Mapping 
 
 - Button 1: Not present
 - Button 2 (Left Short): Open Quick Access Menu in Steam GamepadUI. (New big picture)
@@ -169,10 +170,10 @@ The ONEXPLAYER 1S T08 has three face buttons, one on the left and two on the rig
 - Button 4 (KB Short): Open the GamepadUI (New Big Picture) On-screen Keyboard. Note: Due to a recent Steam client update, this feature will now only function while in game.
 - Button 5 (Left Long): Guide/Mode/Steam/Xbox button
 
-## ONEXPLAYER Mini A07
+### ONEXPLAYER Mini A07
 The ONEXPLAYER GUNDAM GA72 has three face buttons, one on the left and two on the right. It does not have a typical mode/guide/steam/Xbox button, so it must be emulated by one of the face buttons. It also features a BMI-160 gyro.
 
-### Default Mapping 
+#### Default Mapping 
 
 - Button 1 (Left + Turbo): Toggle performance mode 
 - Button 2 (Left Short): Guide/Mode/Steam/Xbox button
@@ -180,10 +181,10 @@ The ONEXPLAYER GUNDAM GA72 has three face buttons, one on the left and two on th
 - Button 4 (KB Short): Open the GamepadUI (New Big Picture) On-screen Keyboard. Note: Due to a recent Steam client update, this feature will now only function while in game.
 - Button 5 (Left Long): Open Quick Access Menu in Steam GamepadUI. (New big picture)
 
-## ONEXPLAYER Mini GA72
+### ONEXPLAYER Mini GA72
 The ONEXPLAYER Mini GA72 has three face buttons, one on the left and two on the right. It does not have a typical mode/guide/steam/Xbox button, so it must be emulated by one of the face buttons.
 
-### Default Mapping 
+#### Default Mapping 
 
 - Button 1: Not present 
 - Button 2 (Left Short): Guide/Mode/Steam/Xbox button
@@ -191,10 +192,10 @@ The ONEXPLAYER Mini GA72 has three face buttons, one on the left and two on the 
 - Button 4 (KB Short): Open the GamepadUI (New Big Picture) On-screen Keyboard. Note: Due to a recent Steam client update, this feature will now only function while in game.
 - Button 5 (Left Long): Open Quick Access Menu in Steam GamepadUI. (New big picture)
 
-## ONEXPLAYER Mini GT72
+### ONEXPLAYER Mini GT72
 The ONEXPLAYER Mini GT72 has three face buttons, one on the left and two on the right.
 
-### Default Mapping 
+#### Default Mapping 
 
 - Button 1: Not present 
 - Button 2 (Left Short): Guide/Mode/Steam/Xbox button
@@ -202,10 +203,10 @@ The ONEXPLAYER Mini GT72 has three face buttons, one on the left and two on the 
 - Button 4 (KB Short): Open the GamepadUI (New Big Picture) On-screen Keyboard. Note: Due to a recent Steam client update, this feature will now only function while in game.
 - Button 5 (Left Long): Open Quick Access Menu in Steam GamepadUI. (New big picture)
 
-## ONEXPLAYER Mini Pro
+### ONEXPLAYER Mini Pro
 The Mini Pro has three face buttons, one on the left and two on the right. It does not have a typical mode/guide/steam/Xbox button, so it must be emulated by one of the face buttons. It also has a BMI-260 gyro that doesn't currently have support in Linux.
 
-### Default Mapping 
+#### Default Mapping 
 
 - Button 1 (Left + Turbo): Toggle performance mode 
 - Button 2 (Left Short): Guide/Mode/Steam/Xbox button
@@ -213,14 +214,13 @@ The Mini Pro has three face buttons, one on the left and two on the right. It do
 - Button 4 (KB Short): Open the GamepadUI (New Big Picture) On-screen Keyboard. Note: Due to a recent Steam client update, this feature will now only function while in game.
 - Button 5 (Left Long): Open Quick Access Menu in Steam GamepadUI. (New big picture)
 
-## ONEXPLAYER GUNDAM GA72
+### ONEXPLAYER GUNDAM GA72
 The ONEXPLAYER GUNDAM GA72 has three face buttons, one on the left and two on the right.It does not have a typical mode/guide/steam/Xbox button, so it must be emulated by one of the face buttons.
 
-### Default Mapping 
+#### Default Mapping 
 
 - Button 1: Not present
 - Button 2 (Left Short): Open Quick Access Menu in Steam GamepadUI. (New big picture)
 - Button 3: Not present 
 - Button 4 (KB Short): Open the GamepadUI (New Big Picture) On-screen Keyboard. Note: Due to a recent Steam client update, this feature will now only function while in game.
 - Button 5 (Left Long): Guide/Mode/Steam/Xbox button
-
