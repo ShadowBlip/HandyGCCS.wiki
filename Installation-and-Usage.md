@@ -3,7 +3,6 @@
 ```
 yay -Sy handygccs-git
 sudo udevadm control -R
-sudo systemctl enable --now handycon
 ```
 
 ### From Source
@@ -16,7 +15,6 @@ sudo make install
 # Removal
 ### From the AUR
 ```
-sudo systemctl disable --now handycon
 yay -U handygccs-git
 ```
 
@@ -28,8 +26,11 @@ sudo make clean
 
 # Usage
 HandyGCCS Runs as a system service. 
+
 To enable: `sudo systemctl enable --now handycon`
+
 To disable: `sudo systemctl disable --now handycon`
+
 
 Devices that use a BMI-160 gyro are also supported by adding any motion from the gyro to the motion of the right joystick. In all applications of this feature, the following behavior is observed:
  - Activate gyro: One long rumble
