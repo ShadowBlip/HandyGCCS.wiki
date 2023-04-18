@@ -1,6 +1,6 @@
 # Supported Devices
 ## Anbernic
-### Abernic Win 600
+### Win 600
 The Abernic Win 600 has three buttons, each with two states (long and short press). It does not have a typical mode/guide/steam/Xbox button, so it must be emulated by one of the face buttons.
 
 #### Default Mapping
