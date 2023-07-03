@@ -11,6 +11,11 @@ The Abernic Win 600 has three buttons, each with two states (long and short pres
 - Button 5 (Windows Logo Short): Guide/Mode/Steam/Xbox button
 - Button 6 (Windows Logo Long): Toggle performance mode 
 
+## AYN
+### Loki Max
+The AYN Loki Max only has a single configurable button.
+- Button 1 (Bottom right face button): Open Quick Access Menu in Steam GamepadUI. (New big picture)
+
 ## AOKZOE
 ### AOKZOE A1
 The AOKZOE A1 has three face buttons, one on the left and two on the right. It does not have a typical mode/guide/steam/Xbox button, so it must be emulated by one of the face buttons. It also has a BMI-260 gyro that doesn't currently have support in Linux.
@@ -25,8 +30,14 @@ The AOKZOE A1 has three face buttons, one on the left and two on the right. It d
 
 ## ASUS
 ### ROG Ally
-The ROG Ally Has buttons. 
-
+The ROG Ally Has two face buttons; Control Center (left) and Armory Crate (right), two rear paddles, and multiple key combinations that produce map-able events. Both rear paddles currently produce the same event and are therefore not distinguishable at this time.  It has a BMI-323 gyro that doesn;t currently have support in Linux.
+- Button 1 (Paddle + Y): Screenshot
+- Button 2 (Short press Armory Crate): Open Quick Access Menu in Steam GamepadUI. (New big picture)
+- Button 3 (Paddle switch): Not currently enabled as a unique button.
+- Button 4 (Paddle + D-Pad UP): Open the GamepadUI (New Big Picture) On-screen Keyboard. Note: Due to a recent Steam client update, this feature will now only function while in game.
+- Button 5 (Short Press Control Center): Guide/Mode/Steam/Xbox button
+- Button 6 (Long press Armory Crate): Toggle performance mode and thermal throttle profile.
+- Button 7 (Paddle + Y): Open Chimera App
 
 ## AYANEO
 ### AYANEO 2/2S
