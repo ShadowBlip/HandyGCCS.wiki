@@ -23,8 +23,13 @@ The AOKZOE A1 has three face buttons, one on the left and two on the right. It d
 - Button 4 (KB Short): Open the GamepadUI (New Big Picture) On-screen Keyboard. Note: Due to a recent Steam client update, this feature will now only function while in game.
 - Button 5 (Left Long): Open Quick Access Menu in Steam GamepadUI. (New big picture)
 
+## ASUS
+### ROG Ally
+The ROG Ally Has buttons. 
+
+
 ## AYANEO
-### AYANEO 2
+### AYANEO 2/2S
 The AYANEO 2 has two face buttons and two top "C" buttons. It does not have a typical mode/guide/steam/Xbox button, so it must be emulated by one of the face buttons.
 
 The AYANEO 2 has a BMI-260 gyro that doesn't currently have support in Linux.
@@ -76,7 +81,7 @@ The non pro AIR has a BMI-160 gyro. The Pro models have a BMI-260 gyro that does
 - Button 5 (Large face): Guide/Mode/Steam/Xbox button
 - Button 6 (Large face + small face): Toggle performance mode.
 
-### AYANEO GEEK
+### AYANEO GEEK/1S
 The AYANEO GEEK has two face buttons and two top "C" buttons. It does not have a typical mode/guide/steam/Xbox button, so it must be emulated by one of the face buttons.
 
 The AYANEO GEEK has a BMI-260 gyro that doesn't currently have support in Linux.
