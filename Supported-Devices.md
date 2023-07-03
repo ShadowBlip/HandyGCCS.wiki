@@ -68,9 +68,9 @@ There are also additional key combos that can be activated by holding the VOL DO
 
 ### AYANEO AIR (series)
 
-The AYANEO AIR and AIR PRO models have two face buttons and two top "C" buttons. It does not have a typical mode/guide/steam/Xbox button, so it must be emulated by one of the face buttons.
+The AYANEO AIR, AIR PRO, and AIR Plus models have two face buttons and two top "C" buttons. It does not have a typical mode/guide/steam/Xbox button, so it must be emulated by one of the face buttons.
 
-The non pro AIR has a BMI-160 gyro. The Pro models have a BMI-260 gyro that doesn't currently have support in Linux.
+The non pro AIR has a BMI-160 gyro. The Pro models have a BMI-260 gyro that doesn't currently have support in Linux. The Plus has a BMI-323 gyro that also doesn't have support in Linux.
 
 #### Default Mapping
 - Button 1 (LC): Screenshot in Steam GamepadUI (New Big Picture)
